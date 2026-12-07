@@ -1,0 +1,22 @@
+name: Ask a question
+description: Not sure how something works, and the Help page did not answer it.
+title: "Question: "
+labels: [question]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The Help page in cvsmith has eight short tutorials and answers to common questions, so it may be worth a look first.
+
+        **Everything on this page is public.** Never paste your CV, profile or API key.
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What have you tried?
+      description: Optional. Which tutorial or answer you read, and where it left you stuck.

@@ -1,0 +1,41 @@
+name: Ask for a feature
+description: Something cvsmith does not do yet that would help you.
+title: "Idea: "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for the idea. Please look through the [open requests](https://github.com/michizler/cvsmith-releases/issues?q=is%3Aopen+label%3Aenhancement) first. If yours is there, add a thumbs up to it instead, as that is how requests are ranked.
+
+        **Everything on this page is public.** Never paste your CV, profile or API key.
+  - type: textarea
+    id: goal
+    attributes:
+      label: What were you trying to do?
+      description: The job you wanted done, not the button you want added. This helps find the best way to do it.
+      placeholder: I apply for jobs in two fields and wanted a different summary for each.
+    validations:
+      required: true
+  - type: textarea
+    id: blocker
+    attributes:
+      label: What got in the way?
+      placeholder: I had to edit the Word file by hand every time.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How would you like it to work?
+      description: Optional. Any idea is welcome, however rough.
+  - type: dropdown
+    id: how-much
+    attributes:
+      label: How much would it help?
+      options:
+        - It would be nice to have
+        - It would save me real time
+        - I cannot use cvsmith without it
+    validations:
+      required: true
