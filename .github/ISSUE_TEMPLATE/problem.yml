@@ -51,6 +51,12 @@ body:
         - Not set up yet
         - Not sure
   - type: input
+    id: version
+    attributes:
+      label: Which version of cvsmith?
+      description: It is at the foot of every page, after Licences.
+      placeholder: Version 0.1.0
+  - type: input
     id: browser
     attributes:
       label: Which browser and device?
