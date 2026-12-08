@@ -6,7 +6,7 @@ You bring your LinkedIn data export and, if you like, your GitHub username. You 
 
 This repo holds the release notes and is where you can report a problem or ask for a feature. The app's source code is private.
 
-The public site is coming soon, and this page will link to it.
+**Use it at [cvsmith.co.uk](https://cvsmith.co.uk).** It is free, with no account to make.
 
 ## Why people use it
 
