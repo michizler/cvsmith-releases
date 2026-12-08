@@ -2,7 +2,7 @@
 
 A tailored CV for every job ad, built only from what you have actually done.
 
-You bring your LinkedIn data export and, if you like, your GitHub username. You paste in the job ads you want to apply for. cvsmith writes one CV per ad, shows how well you match, and lists what the ad asks for that your profile does not show. You can then change any line yourself before you send it.
+You bring your LinkedIn data export, or type your profile in yourself, and if you like, your GitHub username. You paste in the job ads you want to apply for. cvsmith writes one CV per ad, shows how well you match, and lists what the ad asks for that your profile does not show. You can then change any line yourself before you send it.
 
 This repo holds the release notes and is where you can report a problem or ask for a feature. The app's source code is private.
 
@@ -11,6 +11,8 @@ This repo holds the release notes and is where you can report a problem or ask f
 ## Why people use it
 
 **Nothing is made up.** Every line on a cvsmith CV must point to something in your profile, and every line is checked twice before you see it. Anything that cannot be backed up is removed and shown to you. A skill the ad wants that you have no evidence of goes in the gap report instead of on your CV.
+
+**Your profile can say more than LinkedIn does.** Add a role, project, degree, certificate or skill yourself, or a point under any job, and say what you did and achieved. What you add is checked like everything else, stays when you import a newer export and goes in your backups. Keep LinkedIn in step too, as recruiters often look at both.
 
 **Your words have the last say.** Reword a line, take one off or drop a skill straight on the finished CV. Your changes sit beside the checked wording, so you can undo any of them, and the fact report shows exactly what you changed. Each reworded line is checked against your profile again as soon as you make it.
 
@@ -23,10 +25,10 @@ This repo holds the release notes and is where you can report a problem or ask f
 ## Getting started
 
 1. Ask LinkedIn for your data export. It takes a few minutes to ask and LinkedIn emails you when it is ready.
-2. Drop the zip on the cvsmith home page. Only your profile files are opened.
+2. Drop the zip on the cvsmith home page. Only your profile files are opened. No LinkedIn, or yours is out of date? Choose Start from scratch and type your profile in.
 3. Check your profile, set up Claude or Ollama in Settings, and paste your first job ad.
 
-The app has a Help page with eight short tutorials and answers to common questions.
+The app has a Help page with a setup video under three minutes long, eight short tutorials and answers to common questions.
 
 ## Keep your work safe
 
