@@ -14,7 +14,7 @@ This repo holds the release notes and is where you can report a problem or ask f
 
 **Your words have the last say.** Reword a line, take one off or drop a skill straight on the finished CV. Your changes sit beside the checked wording, so you can undo any of them, and the fact report shows exactly what you changed. Each reworded line is checked against your profile again as soon as you make it.
 
-**Your data stays with you.** cvsmith has no server, no accounts, no cookies and no analytics. Your profile, job ads and CVs are kept in your own browser. The only outside services it talks to are the AI you choose and, if you add your username, GitHub.
+**Your data stays with you.** cvsmith has no accounts, no cookies and no tracking. Your profile, job ads and CVs are kept in your own browser and are never sent to us. To see how it is growing, cvsmith counts new users and CVs made, and the kind of job each CV is for, with nothing that could identify you. The only outside services it talks to are the AI you choose and, if you add your username, GitHub.
 
 **You choose the AI.** Use Claude with your own Anthropic API key, usually a few tens of cents per CV, or run a model for free on your own computer with Ollama.
 
@@ -30,7 +30,7 @@ The app has a Help page with eight short tutorials and answers to common questio
 
 ## Keep your work safe
 
-Browsers sometimes clear a site's data on their own. Safari does it after seven days without a visit, and clearing your browsing history does it in any browser. As cvsmith has no server, there is no other copy.
+Browsers sometimes clear a site's data on their own. Safari does it after seven days without a visit, and clearing your browsing history does it in any browser. As cvsmith never receives your data, there is no other copy.
 
 Save a backup now and then from Your data on the Profile page. It is one file with your profile, job ads, CVs and model settings, and it never holds your API key. The app reminds you when you have made or changed a CV since your last backup. To move to another browser or computer, choose Restore from a backup on the home page.
 
