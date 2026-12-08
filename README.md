@@ -2,7 +2,7 @@
 
 A tailored CV for every job ad, built only from what you have actually done.
 
-You bring your LinkedIn data export and, if you like, your GitHub username. You paste in the job ads you want to apply for. cvsmith writes one CV per ad, shows how well you match, and lists what the ad asks for that your profile does not show.
+You bring your LinkedIn data export and, if you like, your GitHub username. You paste in the job ads you want to apply for. cvsmith writes one CV per ad, shows how well you match, and lists what the ad asks for that your profile does not show. You can then change any line yourself before you send it.
 
 This repo holds the release notes and is where you can report a problem or ask for a feature. The app's source code is private.
 
@@ -12,11 +12,13 @@ The public site is coming soon, and this page will link to it.
 
 **Nothing is made up.** Every line on a cvsmith CV must point to something in your profile, and every line is checked twice before you see it. Anything that cannot be backed up is removed and shown to you. A skill the ad wants that you have no evidence of goes in the gap report instead of on your CV.
 
+**Your words have the last say.** Reword a line, take one off or drop a skill straight on the finished CV. Your changes sit beside the checked wording, so you can undo any of them, and the fact report shows exactly what you changed. Each reworded line is checked against your profile again as soon as you make it.
+
 **Your data stays with you.** cvsmith has no server, no accounts, no cookies and no analytics. Your profile, job ads and CVs are kept in your own browser. The only outside services it talks to are the AI you choose and, if you add your username, GitHub.
 
 **You choose the AI.** Use Claude with your own Anthropic API key, usually a few tens of cents per CV, or run a model for free on your own computer with Ollama.
 
-**CVs that get through.** Download a Word file laid out for applicant tracking systems, print to PDF or copy as text. Your email, LinkedIn, GitHub and project links are real links.
+**CVs that get through.** Download a Word file laid out for applicant tracking systems, print to PDF or copy as text. Your email, LinkedIn and GitHub are real links. So are your projects and certificates, whether the link is in LinkedIn's Url box or written into the description.
 
 ## Getting started
 
@@ -26,9 +28,15 @@ The public site is coming soon, and this page will link to it.
 
 The app has a Help page with eight short tutorials and answers to common questions.
 
+## Keep your work safe
+
+Browsers sometimes clear a site's data on their own. Safari does it after seven days without a visit, and clearing your browsing history does it in any browser. As cvsmith has no server, there is no other copy.
+
+Save a backup now and then from Your data on the Profile page. It is one file with your profile, job ads, CVs and model settings, and it never holds your API key. The app reminds you when you have made or changed a CV since your last backup. To move to another browser or computer, choose Restore from a backup on the home page.
+
 ## Report a problem
 
-[Open a problem report](../../issues/new?template=problem.yml). Say what you did, what you expected and what happened instead. The browser you used helps too.
+[Open a problem report](../../issues/new?template=problem.yml). Say what you did, what you expected and what happened instead. The browser you used and the version of cvsmith help too. The version is at the foot of every page.
 
 **Never paste your CV, your profile, your LinkedIn export or your API key into an issue.** Everything here is public. If a problem only shows up with your own data, describe it in your own words or make up a small example.
 
